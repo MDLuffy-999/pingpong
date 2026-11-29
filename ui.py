@@ -83,7 +83,7 @@ class UI:
         mouse = pygame.mouse.get_pos()
         self.button(screen, "ИГРА С БОТОМ", MENU_BUTTONS["bot"], mouse, CYAN)
         self.button(screen, "ДВА ИГРОКА", MENU_BUTTONS["pvp"], mouse, CYAN)
-        self.button(screen, "СЛОЖНОСТЬ:  " + DIFFS[difficulty]["name"], MENU_BUTTONS["level"], mouse, YELLOW)
+        self.button(screen, "Сложность:  " + DIFFS[difficulty]["name"], MENU_BUTTONS["level"], mouse, YELLOW)
         self.button(screen, "УПРАВЛЕНИЕ", MENU_BUTTONS["controls"], mouse, WHITE)
         self.button(screen, "ВЫХОД", MENU_BUTTONS["quit"], mouse, RED)
         self.text(screen, f"Первый кто наберет {WINNING_SCORE} очков побеждает", self.font_small, MUTED, (CX, 566))
